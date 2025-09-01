@@ -8,7 +8,7 @@ A simple and clean web app built with <strong>HTML</strong>, <strong>CSS</strong
 
 <h2>📸 Preview</h2>
 <div align="center">
-  <img src="screenshot.gif" width="800" alt="Repo Finder Preview"/>
+  <img src="screenshoot.gif" width="800" alt="Repo Finder Preview"/>
 </div>
 
 <hr>
